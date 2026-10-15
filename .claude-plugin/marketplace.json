@@ -73,7 +73,7 @@
         "source": "url",
         "url": "https://github.com/Getty/skilletor.git"
       },
-      "description": "Remote skills, agents and rules for Claude Code and Codex — declared once in skilletor.json, synced on every session, templated per project. Adds sources like marketplaces and puts the skilletor CLI on PATH.",
+      "description": "Remote skills, agents and rules for Claude Code, Codex and Hermes Agent — declared once in skilletor.json, synced on every session, templated per project. Adds sources like marketplaces and puts the skilletor CLI on PATH.",
       "license": "MIT",
       "homepage": "https://github.com/Getty/skilletor",
       "category": "productivity",
