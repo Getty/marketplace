@@ -8,6 +8,18 @@
   "description": "Plugins by Getty for Claude Code and Codex — skill distribution, subagent briefing, and whatever comes next.",
   "plugins": [
     {
+      "name": "agent-construction-kit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Getty/agent-construction-kit.git"
+      },
+      "description": "Prepares a machine for agent teams on Claude Code: prerequisites, the plugins they need, and claude_with_<provider> starters for any model service, local models and OpenAI through a proxy.",
+      "license": "Artistic-2.0",
+      "homepage": "https://github.com/Getty/agent-construction-kit",
+      "category": "productivity",
+      "tags": ["agents", "subagents", "setup", "providers", "wrappers"]
+    },
+    {
       "name": "agent-irc",
       "source": {
         "source": "url",

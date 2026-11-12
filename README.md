@@ -17,6 +17,7 @@ codex plugin marketplace add Getty/marketplace     # Codex
 
 | Plugin | What it does | License | Claude Code | Codex |
 |---|---|:--:|:--:|:--:|
+| [`agent-construction-kit`](https://github.com/Getty/agent-construction-kit) | Prepares a machine for agent teams: checks the prerequisites, installs the plugins they need, and creates `claude_with_<provider>` starters for any model service with an Anthropic-compatible API, local models and OpenAI through a proxy. You answer questions; the agent runs the commands. | Artistic-2.0 | ✅ | — |
 | [`agent-irc`](https://github.com/Getty/agent-irc) | Mirrors a session into IRC as it happens: each prompt, each tool call with its duration, subagents starting and finishing with what they consumed, the turn's total in tokens when it ends. One nick per session, so a channel of running agents reads like a team room. Python 3.9+, standard library only. Tool outputs never leave the machine. | Artistic-2.0 | ✅ | ✅ |
 | [`briefing`](https://github.com/Getty/briefing) | Subagents declare the skills they need; a hook loads those skill bodies into the agent's context *before* its first turn. No "MANDATORY: read X first" pleading, no silent skips. | Artistic-2.0 | ✅ | ✅ |
 | [`loadguard`](https://github.com/Getty/loadguard) | Runs each session in its own systemd scope with memory and CPU limits, so one runaway command is killed inside that session instead of swapping the whole machine to death. Under memory pressure, or with too many heavy commands running across sessions, it refuses the next test suite, build or headless agent — and any command it has seen eat a fifth of the RAM — and tells the model why. Never rewrites a command: permissions, `cd` and exit codes stay untouched. Linux with systemd only. | Artistic-2.0 | ✅ | ✅ |
@@ -25,6 +26,7 @@ codex plugin marketplace add Getty/marketplace     # Codex
 | [`skills`](https://github.com/Getty/skills) | The skills that belong to no single project: Perl house style and release tooling, git conventions, Kubernetes and containers, PostgreSQL with pgvector and Apache AGE, driving Claude Code and Codex headless, building plugins for Claude Code, Codex and Hermes Agent, and the craft of writing skills themselves. A skill lives there only as long as nothing else claims it. | Artistic-2.0 | ✅ | ✅ |
 
 ```
+/plugin install agent-construction-kit@getty
 /plugin install agent-irc@getty
 /plugin install briefing@getty
 /plugin install loadguard@getty
