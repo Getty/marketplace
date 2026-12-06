@@ -6,6 +6,10 @@
     "url": "https://github.com/Getty"
   },
   "description": "Plugins by Getty for Claude Code and Codex: agent team setup, skill distribution, context and host safety.",
+  "allowCrossMarketplaceDependenciesOn": [
+    "anthropic-plugin-directory",
+    "claude-plugins-official"
+  ],
   "plugins": [
     {
       "name": "agent-construction-kit",
