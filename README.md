@@ -13,6 +13,10 @@ Register it once and install what you need; no separate marketplace per plugin.
 codex plugin marketplace add https://github.com/Getty/marketplace.git     # Codex
 ```
 
+You could also use the short form `Getty/marketplace`, but we suggest the URL: it needs no
+SSH key that works on GitHub. With the short form, a machine that has an SSH key GitHub
+does not know fails to clone.
+
 ## Plugins
 
 | Plugin | What it does | License | Claude Code | Codex |
