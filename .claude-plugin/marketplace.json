@@ -71,7 +71,7 @@
         "url": "https://github.com/Getty/ruler.git",
         "ref": "v0.11.0"
       },
-      "description": "Keeps CLAUDE.md and the rules without paths in context across every compaction, and their copies out of the compaction summary.",
+      "description": "Keeps CLAUDE.md and the rules without paths in context across every compaction, and asks the compaction summary to leave copies of them out.",
       "license": "Artistic-2.0",
       "homepage": "https://github.com/Getty/ruler",
       "category": "productivity",
