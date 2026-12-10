@@ -27,6 +27,7 @@ does not know fails to clone.
 | [`ruler`](https://github.com/Getty/ruler) | Keeps your project instructions in context across compactions. Before one, it tells the summary which instruction files come back from disk anyway, so their content stays out of it; after one, it checks which of them Claude Code reported as reloaded and attaches the ones that did not come back, read fresh from disk. Covers what loads at session start: `CLAUDE.md`, rules without `paths:` and their `@import`s. Adds nothing when everything came back. | Artistic-2.0 | ✅ | — |
 | [`skilletor`](https://github.com/Getty/skilletor) | Skills, agents and rules from wherever they live — git repos, https tarballs, local directories, Claude plugin repos, even a project's own `.claude/` folder — declared once in `skilletor.json`, synced at every session start and rendered per project from Nunjucks templates. A source a cloned project declares installs only after you trust it. Ships the `skilletor` CLI. If you want shared skills, this is most likely the one you want. | Artistic-2.0 | ✅ | ✅ |
 | [`skills`](https://github.com/Getty/skills) | The skills that belong to no single project: Perl house style and release tooling, git conventions, Kubernetes and containers, PostgreSQL with pgvector and Apache AGE, driving Claude Code and Codex headless, building plugins for Claude Code, Codex and Hermes Agent, and the craft of writing skills themselves. A skill lives there only as long as nothing else claims it. | Artistic-2.0 | ✅ | ✅ |
+| [`thinktwice`](https://github.com/Getty/thinktwice) | A pause before risky shell commands, decided by rules you write and not by a model. A matching command is refused once with the reason, and runs when the agent repeats it with an acknowledgement; or it is blocked, sent to the permission prompt, or handed to an HTTPS endpoint or MCP tool that judges the damage. Ships example rules for publishing, deleting, wiping disks, dropping databases and powering off. Works in bypass mode. | Artistic-2.0 | ✅ | — |
 
 ```
 /plugin install agent-construction-kit@getty
@@ -35,6 +36,7 @@ does not know fails to clone.
 /plugin install ruler@getty
 /plugin install skilletor@getty
 /plugin install skills@getty
+/plugin install thinktwice@getty
 
 codex plugin add agent-irc@getty
 codex plugin add loadguard@getty
@@ -42,7 +44,7 @@ codex plugin add skilletor@getty
 codex plugin add skills@getty
 ```
 
-agent-construction-kit, agent-irc, loadguard, ruler and skilletor run on Bun, which you do
+agent-construction-kit, agent-irc, loadguard, ruler, skilletor and thinktwice run on Bun, which you do
 not install yourself: the first session after the install downloads the pinned Bun (about
 51 MB) once into `~/.getty`, and every one of these plugins shares it. Nothing else is
 needed: no Python, no Node.js.
