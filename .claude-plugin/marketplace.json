@@ -12,7 +12,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/agent-construction-kit.git",
-        "ref": "v0.12.0"
+        "ref": "v0.12.1"
       },
       "description": "Prepares a machine for agent teams on Claude Code: prerequisites, the plugins they need, and claude_with_<provider> starters for any model service, local models and OpenAI through a proxy.",
       "license": "Artistic-2.0",
@@ -31,7 +31,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/agent-irc.git",
-        "ref": "v0.11.0"
+        "ref": "v0.11.1"
       },
       "description": "Mirrors a session's activity into IRC: prompts, tool calls with durations, subagents, token usage. One nick per session.",
       "license": "Artistic-2.0",
@@ -50,7 +50,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/loadguard.git",
-        "ref": "v0.11.0"
+        "ref": "v0.11.1"
       },
       "description": "Keeps AI-issued shell commands from taking down the host: each session runs in its own systemd scope with memory and CPU limits, and under memory pressure heavy commands (test suites, builds, headless agents, anything it has seen eat a fifth of the RAM) are refused with the reason told to the model. Linux only.",
       "license": "Artistic-2.0",
@@ -69,7 +69,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/ruler.git",
-        "ref": "v0.11.0"
+        "ref": "v0.11.1"
       },
       "description": "Keeps CLAUDE.md and the rules without paths in context across every compaction, and asks the compaction summary to leave copies of them out.",
       "license": "Artistic-2.0",
