@@ -12,7 +12,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/agent-construction-kit.git",
-        "ref": "v0.12.1"
+        "ref": "v0.12.2"
       },
       "description": "Prepares a machine for agent teams on Claude Code: prerequisites, the plugins they need, and claude_with_<provider> starters for any model service, local models and OpenAI through a proxy.",
       "license": "Artistic-2.0",
@@ -31,7 +31,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/agent-irc.git",
-        "ref": "v0.11.1"
+        "ref": "v0.11.2"
       },
       "description": "Mirrors a session's activity into IRC: prompts, tool calls with durations, subagents, token usage. One nick per session.",
       "license": "Artistic-2.0",
@@ -50,7 +50,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/loadguard.git",
-        "ref": "v0.11.1"
+        "ref": "v0.11.2"
       },
       "description": "Keeps AI-issued shell commands from taking down the host: each session runs in its own systemd scope with memory and CPU limits, and under memory pressure heavy commands (test suites, builds, headless agents, anything it has seen eat a fifth of the RAM) are refused with the reason told to the model. Linux only.",
       "license": "Artistic-2.0",
@@ -69,7 +69,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/ruler.git",
-        "ref": "v0.11.1"
+        "ref": "v0.11.2"
       },
       "description": "Keeps CLAUDE.md and the rules without paths in context across every compaction, and asks the compaction summary to leave copies of them out.",
       "license": "Artistic-2.0",
@@ -88,7 +88,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/skilletor.git",
-        "ref": "v0.11.2"
+        "ref": "v0.11.3"
       },
       "description": "Remote skills, agents and rules for Claude Code, Codex and Hermes Agent — declared once in skilletor.json, synced on every session, templated per project. Adds sources like marketplaces and puts the skilletor CLI on PATH.",
       "license": "Artistic-2.0",
@@ -127,7 +127,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Getty/thinktwice.git",
-        "ref": "v0.11.1"
+        "ref": "v0.11.2"
       },
       "description": "A pause before risky shell commands, decided by your rules and not by a model: a matching command is refused once with the reason and runs after an acknowledgement, is blocked, goes to the permission prompt, or is sent to an HTTPS endpoint or MCP tool that assesses the damage. Works in bypass mode.",
       "license": "Artistic-2.0",
