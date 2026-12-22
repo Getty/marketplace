@@ -75,6 +75,19 @@ format, the sending-rate knobs, and what each level discloses are in the
 [plugin's README](https://github.com/Getty/agent-irc#readme) and its
 [privacy note](https://github.com/Getty/agent-irc/blob/main/PRIVACY.md).
 
+## For Hermes Agent
+
+Plugins for [Hermes Agent](https://github.com/NousResearch/hermes-agent). Hermes installs them
+straight from their repository, not through this catalog.
+
+| Plugin | What it does | License |
+|---|---|:--:|
+| [`claude-code-sessions`](https://github.com/Getty/hermes-claude-code-sessions) | Runs your Claude Code sessions through Hermes, on this machine or over ssh: start them, talk to them, stop them, and hear when one is done or stuck. Hermes judges the permission requests of the sessions it started against their task and brings you the doubtful ones; a plan is always yours to approve. Early, not released yet. | Artistic-2.0 |
+
+```
+hermes plugins install Getty/hermes-claude-code-sessions/claude_code_sessions
+```
+
 ## Not mine, but recommended
 
 Plugins from other people that I install on every machine. They are not in this catalog —
