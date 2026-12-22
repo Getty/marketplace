@@ -83,9 +83,11 @@ straight from their repository, not through this catalog.
 | Plugin | What it does | License |
 |---|---|:--:|
 | [`claude-code-sessions`](https://github.com/Getty/hermes-claude-code-sessions) | Runs your Claude Code sessions through Hermes, on this machine or over ssh: start them, talk to them, stop them, and hear when one is done or stuck. Hermes judges the permission requests of the sessions it started against their task and brings you the doubtful ones; a plan is always yours to approve. Early, not released yet. | Artistic-2.0 |
+| [`man-at-arms`](https://github.com/Getty/hermes-man-at-arms) | Puts all your task boards on one page: cards as columns from backlog to done, who works on what, tabs by topic, blocked cards on top of their column. Reads karr boards straight from git, Hermes' own kanban and JSON files, and never changes a board. Early, not released yet. | Artistic-2.0 |
 
 ```
 hermes plugins install Getty/hermes-claude-code-sessions/claude_code_sessions
+hermes plugins install Getty/hermes-man-at-arms/man_at_arms
 ```
 
 ## Not mine, but recommended
